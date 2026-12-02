@@ -1,4 +1,4 @@
-module github.com/Z3-N0/flexlog
+module github.com/Z3-N0/flexlog/v2
 
 go 1.25.0
 

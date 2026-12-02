@@ -6,7 +6,7 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/Z3-N0/flexlog"
+	"github.com/Z3-N0/flexlog/v2"
 )
 
 const defaultPort = 8080

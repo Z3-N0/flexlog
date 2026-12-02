@@ -1,8 +1,8 @@
 package flexlog
 
 import (
-	"github.com/Z3-N0/flexlog/core"
-	"github.com/Z3-N0/flexlog/sinks"
+	"github.com/Z3-N0/flexlog/v2/core"
+	"github.com/Z3-N0/flexlog/v2/sinks"
 )
 
 // type aliases

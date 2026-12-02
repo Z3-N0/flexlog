@@ -7,7 +7,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/Z3-N0/flexlog"
+	"github.com/Z3-N0/flexlog/v2"
 )
 
 // example SQLiteSink to demonstrate how to implement a custom sink, any type with Write and Close satisfies the sink interface.

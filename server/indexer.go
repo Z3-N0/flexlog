@@ -7,7 +7,7 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/Z3-N0/flexlog"
+	"github.com/Z3-N0/flexlog/v2"
 )
 
 // FileIndex holds the byte offsets for every line in a single log file.

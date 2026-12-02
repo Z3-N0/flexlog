@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Z3-N0/flexlog/sinks"
+	"github.com/Z3-N0/flexlog/v2/sinks"
 )
 
 // helper to build standard args for Write calls

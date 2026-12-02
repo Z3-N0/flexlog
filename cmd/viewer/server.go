@@ -10,9 +10,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/Z3-N0/flexlog"
-	"github.com/Z3-N0/flexlog/server"
-	"github.com/Z3-N0/flexlog/web"
+	"github.com/Z3-N0/flexlog/v2"
+	"github.com/Z3-N0/flexlog/v2/server"
+	"github.com/Z3-N0/flexlog/v2/web"
 	"golang.org/x/sync/errgroup"
 )
 

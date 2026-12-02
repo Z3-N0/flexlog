@@ -8,7 +8,7 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/Z3-N0/flexlog/sinks"
+	"github.com/Z3-N0/flexlog/v2/sinks"
 )
 
 // Context key is defined as its own type to avoid collision with other packages.

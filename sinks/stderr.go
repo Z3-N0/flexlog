@@ -3,7 +3,7 @@ package sinks
 import (
 	"os"
 
-	"github.com/Z3-N0/flexlog/formatter"
+	"github.com/Z3-N0/flexlog/v2/formatter"
 )
 
 // StderrSink writes formatted log entries to stderr.

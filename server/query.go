@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/Z3-N0/flexlog"
+	"github.com/Z3-N0/flexlog/v2"
 )
 
 // Query holds all filter and pagination parameters for a log search.
