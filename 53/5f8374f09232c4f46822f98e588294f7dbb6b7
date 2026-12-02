@@ -1,0 +1,55 @@
+cmd/viewer/main.go
+  h_7b60101b83264f 9
+cmd/viewer/server.go
+  h_7b60101b83264f 13-15
+core/logger.go
+  h_7b60101b83264f 11
+examples/main.go
+  h_7b60101b83264f 10
+flexlog.go
+  h_7b60101b83264f 4-5
+go.mod
+  h_7b60101b83264f 1
+server/indexer.go
+  h_7b60101b83264f 10
+server/parser.go
+  h_7b60101b83264f 10
+server/parser_test.go
+  h_7b60101b83264f 8
+server/query.go
+  h_7b60101b83264f 14
+server/query_test.go
+  h_7b60101b83264f 11
+server/scanner.go
+  h_7b60101b83264f 11
+sinks/file.go
+  h_7b60101b83264f 7
+sinks/sink_test.go
+  h_7b60101b83264f 13
+sinks/stderr.go
+  h_7b60101b83264f 6
+sinks/stdout.go
+  h_7b60101b83264f 6
+sinks/writer.go
+  h_7b60101b83264f 7
+web/app.go
+  h_7b60101b83264f 10-12
+web/handlers/handlers.go
+  h_7b60101b83264f 7-9
+web/routes.go
+  h_7b60101b83264f 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "535f8374f09232c4f46822f98e588294f7dbb6b7",
+  "prompts": {},
+  "humans": {
+    "h_160bcf5600f276": {
+      "author": "Z3-N0"
+    },
+    "h_7b60101b83264f": {
+      "author": "Z3-N0 <saravanpramesh@gmail.com>"
+    }
+  }
+}
