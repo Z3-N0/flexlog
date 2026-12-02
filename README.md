@@ -5,7 +5,7 @@ Fast, structured and customisable logging for Go. No reflection, no bloat - just
 ## Installation
 
 ```bash
-go get github.com/Z3-N0/flexlog
+go get github.com/Z3-N0/flexlog/v2
 ```
 
 Requires Go 1.25+.
@@ -15,7 +15,7 @@ Requires Go 1.25+.
 ```go
 import (
     "context"
-    "github.com/Z3-N0/flexlog"
+    "github.com/Z3-N0/flexlog/v2"
 )
 
 func main() {
@@ -187,7 +187,7 @@ Flexlog ships with a self-hosted web UI for browsing and filtering your logs. It
 
 ### Download
 
-Grab the latest binary for your platform from the [Releases](https://github.com/Z3-N0/flexlog/releases/latest) page.
+Grab the latest binary for your platform from the [Releases](https://github.com/Z3-N0/flexlog/v2/releases/latest) page.
 
 | Platform      | File                                  |
 | ------------- | ------------------------------------- |

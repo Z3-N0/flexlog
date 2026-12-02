@@ -4,9 +4,9 @@ import (
 	"net/http"
 	"strconv"
 
-	"github.com/Z3-N0/flexlog"
-	"github.com/Z3-N0/flexlog/server"
-	"github.com/Z3-N0/flexlog/web/templates"
+	"github.com/Z3-N0/flexlog/v2"
+	"github.com/Z3-N0/flexlog/v2/server"
+	"github.com/Z3-N0/flexlog/v2/web/templates"
 )
 
 // ViewerApp is the interface handlers use to access app state.

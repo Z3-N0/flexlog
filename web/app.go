@@ -7,9 +7,9 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/Z3-N0/flexlog"
-	"github.com/Z3-N0/flexlog/server"
-	"github.com/Z3-N0/flexlog/web/templates"
+	"github.com/Z3-N0/flexlog/v2"
+	"github.com/Z3-N0/flexlog/v2/server"
+	"github.com/Z3-N0/flexlog/v2/web/templates"
 )
 
 // App holds all runtime state for the viewer.

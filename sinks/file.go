@@ -4,7 +4,7 @@ import (
 	"os"
 	"sync"
 
-	"github.com/Z3-N0/flexlog/formatter"
+	"github.com/Z3-N0/flexlog/v2/formatter"
 )
 
 // FileSink writes formatted log entries to a file.

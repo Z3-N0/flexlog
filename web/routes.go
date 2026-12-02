@@ -3,7 +3,7 @@ package web
 import (
 	"net/http"
 
-	"github.com/Z3-N0/flexlog/web/handlers"
+	"github.com/Z3-N0/flexlog/v2/web/handlers"
 )
 
 // Routes registers all HTTP routes and returns the handler.

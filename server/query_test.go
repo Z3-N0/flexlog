@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/Z3-N0/flexlog"
+	"github.com/Z3-N0/flexlog/v2"
 )
 
 // ── helpers ──────────────────────────────────────────────────────────────────
